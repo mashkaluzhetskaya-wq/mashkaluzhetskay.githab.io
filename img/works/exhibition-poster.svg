@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="posterTitle posterDesc">
+  <title id="posterTitle">Афиша выставки «Форма. Свет. Линия»</title>
+  <desc id="posterDesc">Геометрический плакат в стиле швейцарской типографики для выставки современного дизайна</desc>
+
+  <!-- Background studio desk -->
+  <rect width="800" height="600" fill="#EAE4DC"/>
+  <rect x="0" y="460" width="800" height="140" fill="#DCD4C9"/>
+
+  <!-- Poster frame shadow -->
+  <rect x="198" y="46" width="420" height="516" rx="4" fill="#2B2723" opacity="0.16"/>
+  <!-- Poster sheet -->
+  <rect x="190" y="38" width="420" height="516" fill="#FAF7F2"/>
+
+  <!-- Swiss grid lines -->
+  <line x1="190" y1="168" x2="610" y2="168" stroke="#1E1E22" stroke-width="1.5"/>
+  <line x1="190" y1="430" x2="610" y2="430" stroke="#1E1E22" stroke-width="1.5"/>
+  <line x1="400" y1="168" x2="400" y2="430" stroke="#1E1E22" stroke-width="1.5"/>
+
+  <!-- Header typography -->
+  <text x="218" y="84" fill="#1E1E22" font-family="system-ui, 'Segoe UI', sans-serif" font-size="12" font-weight="700" letter-spacing="3">ВЫСТАВКА СОВРЕМЕННОГО ДИЗАЙНА</text>
+  <text x="218" y="138" fill="#1E1E22" font-family="system-ui, 'Segoe UI', sans-serif" font-size="40" font-weight="800" letter-spacing="-1">ФОРМА. СВЕТ.</text>
+
+  <!-- Geometric composition -->
+  <rect x="218" y="192" width="156" height="214" fill="#1E1E22"/>
+  <circle cx="296" cy="299" r="62" fill="#C85A32"/>
+  <path d="M296 237 A62 62 0 0 1 296 361 Z" fill="#FAF7F2"/>
+
+  <rect x="424" y="192" width="158" height="100" fill="#D9B99B"/>
+  <path d="M424 292 L582 192 L582 292 Z" fill="#3B6E68"/>
+
+  <circle cx="464" cy="358" r="44" fill="none" stroke="#1E1E22" stroke-width="12"/>
+  <line x1="518" y1="316" x2="580" y2="404" stroke="#C85A32" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Footer poster info -->
+  <text x="218" y="476" fill="#C85A32" font-family="system-ui, 'Segoe UI', sans-serif" font-size="36" font-weight="800" letter-spacing="1">ЛИНИЯ</text>
+  <text x="218" y="506" fill="#1E1E22" font-family="system-ui, 'Segoe UI', sans-serif" font-size="13" font-weight="600">12 ОКТЯБРЯ — 24 НОЯБРЯ 2026</text>
+  <text x="218" y="528" fill="#63615E" font-family="system-ui, 'Segoe UI', sans-serif" font-size="12">САНКТ-ПЕТЕРБУРГ • ГАЛЕРЕЯ СЕТКИ</text>
+  <text x="582" y="528" text-anchor="end" fill="#1E1E22" font-family="system-ui, 'Segoe UI', sans-serif" font-size="12" font-weight="700">0+</text>
+</svg>
